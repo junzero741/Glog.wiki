@@ -6,3 +6,6 @@
 - [ ] 새 글 작성 버튼
 
 
+
+
+## Global Footer
